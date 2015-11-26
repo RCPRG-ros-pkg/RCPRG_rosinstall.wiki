@@ -29,15 +29,16 @@ Welcome to the RCPRG_rosinstall wiki!
     source devel/setup.bash
     roscore
 ### In the second terminal:
-    `cd ~/ws_barretthand_sim/underlay`
-    `source devel/setup.bash`
-    `roslaunch barrett_hand_defs upload_robot.launch`
+    cd ~/ws_barretthand_sim/underlay
+    source devel/setup.bash
+    roslaunch barrett_hand_defs upload_robot.launch
 ### In the third terminal:
-    `cd ~/ws_barretthand_sim/underlay`
-    `source devel/setup.bash`
-    `rosrun rviz rviz`
-    (add the robot_model and markers' topic)
+    cd ~/ws_barretthand_sim/underlay
+    source devel/setup.bash
+    rosrun rviz rviz
+
+(add the robot_model and markers' topic)
 ### In the fourth terminal:
-    `cd ~/ws_barretthand_sim/underlay`
-    `source devel/setup.bash`
-    `rosrun barrett_hand_sim_dart gen_models.sh`
+    cd ~/ws_barretthand_sim/underlay
+    source devel/setup.bash
+    rosrun barrett_hand_sim_dart gen_models.sh
