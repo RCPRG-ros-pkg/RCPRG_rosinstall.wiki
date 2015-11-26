@@ -8,7 +8,6 @@ Welcome to the RCPRG_rosinstall wiki!
 3. DART (http://dartsim.github.io)
 
     `sudo apt-get install libdart5-dev`
-
     `sudo apt-get install libdart-core5-dev`
 4. Eigen:
 
@@ -16,7 +15,6 @@ Welcome to the RCPRG_rosinstall wiki!
 5. PCL:
 
     `sudo apt-get install ros-indigo-pcl-ros`
-
     `sudo apt-get install ros-indigo-pcl-conversions`
 
 ## Compilation:
