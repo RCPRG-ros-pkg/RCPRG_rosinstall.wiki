@@ -5,8 +5,8 @@ Welcome to the RCPRG_rosinstall wiki!
 2. ROS Indigo:
     `sudo apt-get install ros-indigo-desktop-full`
 3. DART (http://dartsim.github.io)
-    `sudo apt-get install libdart5-dev
-    sudo apt-get install libdart-core5-dev`
+`    sudo apt-get install libdart5-dev`
+`    sudo apt-get install libdart-core5-dev`
 4. Eigen:
     `sudo apt-get install libeigen3-dev`
 5. PCL:
