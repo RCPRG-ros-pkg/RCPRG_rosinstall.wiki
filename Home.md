@@ -8,6 +8,7 @@ Welcome to the RCPRG_rosinstall wiki!
 3. DART (http://dartsim.github.io)
 
     `sudo apt-get install libdart5-dev`
+
     `sudo apt-get install libdart-core5-dev`
 4. Eigen:
 
@@ -15,13 +16,14 @@ Welcome to the RCPRG_rosinstall wiki!
 5. PCL:
 
     `sudo apt-get install ros-indigo-pcl-ros`
+
     `sudo apt-get install ros-indigo-pcl-conversions`
 
 ## Compilation:
-    `cd ~`
-    `wget https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/barretthand_sim_setup.sh -O barretthand_sim_setup.sh`
-    `chmod 755 barretthand_sim_setup.sh`
-    `./barretthand_sim_setup.sh ws_barretthand_sim`
+    cd ~
+    wget https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/barretthand_sim_setup.sh -O barretthand_sim_setup.sh
+    chmod 755 barretthand_sim_setup.sh
+    ./barretthand_sim_setup.sh ws_barretthand_sim
 
 ## Running:
 ### In the first terminal:
@@ -37,7 +39,7 @@ Welcome to the RCPRG_rosinstall wiki!
     source devel/setup.bash
     rosrun rviz rviz
 
-(add the robot_model and markers' topic)
+Add the robot_model and markers' topic.
 ### In the fourth terminal:
     cd ~/ws_barretthand_sim/underlay
     source devel/setup.bash
