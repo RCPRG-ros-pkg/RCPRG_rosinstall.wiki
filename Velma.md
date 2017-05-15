@@ -28,10 +28,10 @@ Wait till workspace is downloaded and compiled. It may take a while (few hours).
 # Running the simulator
 The workspace's setup.bash must be sourced in each terminal :`source [path_to_workspace]/top/devel/setup.bash`.
 Run:
-1 `roscore`
-1 VE of simulated Velma robot: `roslaunch velma_sim_gazebo velma_gazebo_re_ve.launch`
-1 CS of core agent: `roslaunch velma_core_cs velma_core_cs.launch`
-1 CS of task agent: `roslaunch velma_task_cs_ros_interface velma_task_cs_ros_interface.launch`
+1. `roscore`
+1. VE of simulated Velma robot: `roslaunch velma_sim_gazebo velma_gazebo_re_ve.launch`
+1. CS of core agent: `roslaunch velma_core_cs velma_core_cs.launch`
+1. CS of task agent: `roslaunch velma_task_cs_ros_interface velma_task_cs_ros_interface.launch`
 
 
 Then run
