@@ -33,5 +33,12 @@ Run:
 1. CS of core agent: `roslaunch velma_core_cs velma_core_cs.launch`
 1. CS of task agent: `roslaunch velma_task_cs_ros_interface velma_task_cs_ros_interface.launch`
 
+All three subsystems must run on one machine.
 
-Then run
+You can also run:
+* rqt utility to see the state of the subsystems: `rosrun rqt_agent rqt_agent`
+* rviz to see the state of the robot: `rosrun rviz rviz`
+* gazebo client to see the state of simulator: `gzclient`
+* example scripts:
+  * for Cartesian impedance: `rosrun velma_task_cs_ros_interface cimp_test.py`
+  * for joint impedance: `rosrun velma_task_cs_ros_interface jimp_test.py`
