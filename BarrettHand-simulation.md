@@ -1,4 +1,3 @@
-Welcome to the RCPRG_rosinstall wiki!
 # BarrettHand simulation:
 ## You should install:
 1. Ubuntu 14.04 LTS
