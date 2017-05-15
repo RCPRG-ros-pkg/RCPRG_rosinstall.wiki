@@ -17,9 +17,13 @@ ros-kinetic-common-tutorials, ros-kinetic-geometry-tutorials, ros-kinetic-robot,
 The details on workspace dependencies are provided during the set-up procedure.
 
 # Set-up
-Download the [set-up script](https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/velma_setup.sh).
-Change its permissions and execute: `velma_setup.sh [version] directory`.
+Source ROS Kinetic: `source /opt/ros/kinetic/setup.bash`.
+Download the [set-up script](https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/velma_setup.sh). Change its permissions and execute: `chmod 755 velma_setup.sh && velma_setup.sh [version] directory`.
 If version is omitted, the newest stable version is downloaded.
 To see the full list of available versions execute the script without arguments.
 The argument `directory` is the destination installation directory.
 
+Wait till workspace is downloaded and compiled. It may take a while (few hours).
+
+# Running the simulator
+The workspace's setup.bash must be sourced in each terminal :`source [path_to_workspace]/top/devel/setup.bash`.
