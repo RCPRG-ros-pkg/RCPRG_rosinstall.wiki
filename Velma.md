@@ -4,6 +4,12 @@ This page describes how to set up workspace for WUT Velma robot.
 The workspace was tested for the following environment:
 * Ubuntu 16.04 with ros-kinetic
 
+You should uninstall some packages using command:
+    sudo apt remove ros-kinetic-desktop-full libdart libsdformat libignition-math2 gazebo
+
+And to install dependencies, use command:
+    sudo apt install libprotobuf-dev libprotoc-dev protobuf-compiler libtinyxml2-dev libtar-dev libtbb-dev libfreeimage-dev libignition-transport0-dev omniorb omniidl libomniorb4-dev libxerces-c-dev doxygen python-catkin-tools libqtwebkit-dev libgts-dev ros-kinetic-desktop ros-kinetic-polled-camera ros-kinetic-camera-info-manager ros-kinetic-control-toolbox ros-kinetic-controller-manager-msgs ros-kinetic-controller-manager ros-kinetic-urdfdom-py ros-kinetic-transmission-interface ros-kinetic-eigen-conversions ros-kinetic-octomap ros-kinetic-octomap-ros
+
 All dependencies should be satisfied on machines in labs 012 and P109. In case of any errors please contact the maintainer.
 
 Please note that ros-kinetic-desktop package should be installed.
@@ -12,7 +18,10 @@ Gazebo should be uninstalled.
 Update:
 Currently, there is a mistake in ros-kinetic-desktop package, so it depends on Gazebo.
 The workaround is to install the following packages:
-ros-kinetic-common-tutorials, ros-kinetic-geometry-tutorials, ros-kinetic-robot, ros-kinetic-ros-tutorials, ros-kinetic-roslint, ros-kinetic-visualization-tutorials, ros-kinetic-viz
+    sudo apt install ros-kinetic-common-tutorials ros-kinetic-geometry-tutorials ros-kinetic-robot ros-kinetic-ros-tutorials ros-kinetic-roslint ros-kinetic-visualization-tutorials ros-kinetic-viz
+
+and uninstall ros-kinetic-desktop:
+    sudo apt remove ros-kinetic-desktop
 
 The details on workspace dependencies are provided during the set-up procedure.
 
