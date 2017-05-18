@@ -10,7 +10,8 @@ You should uninstall some packages using command:
 
 And to install dependencies, use command:
 
-    sudo apt install libprotobuf-dev libprotoc-dev protobuf-compiler libtinyxml2-dev\
+    sudo apt install libfcl-dev\
+     libprotobuf-dev libprotoc-dev protobuf-compiler libtinyxml2-dev\
      libtar-dev libtbb-dev libfreeimage-dev libignition-transport0-dev omniorb omniidl\
      libomniorb4-dev libxerces-c-dev doxygen python-catkin-tools libqtwebkit-dev libgts-dev\
      ros-kinetic-polled-camera ros-kinetic-camera-info-manager\
