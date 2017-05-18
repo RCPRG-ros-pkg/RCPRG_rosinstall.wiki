@@ -27,7 +27,9 @@ Update:
 Currently, there is a mistake in ros-kinetic-desktop package, so it depends on Gazebo.
 The workaround is to install the following packages:
 
-    sudo apt install ros-kinetic-common-tutorials ros-kinetic-geometry-tutorials ros-kinetic-robot ros-kinetic-ros-tutorials ros-kinetic-roslint ros-kinetic-visualization-tutorials ros-kinetic-viz
+    sudo apt install ros-kinetic-common-tutorials ros-kinetic-geometry-tutorials\
+     ros-kinetic-robot ros-kinetic-ros-tutorials ros-kinetic-roslint\
+     ros-kinetic-visualization-tutorials ros-kinetic-viz
 
 and uninstall ros-kinetic-desktop:
 
