@@ -43,7 +43,10 @@ and uninstall ros-kinetic-desktop:
 The details on workspace dependencies are provided during the set-up procedure.
 
 # Set-up
-Source ROS Kinetic: `source /opt/ros/kinetic/setup.bash`.
+Source ROS Kinetic: 
+
+    source /opt/ros/kinetic/setup.bash
+
 Download the [set-up script](https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/velma_setup.sh). Change its permissions:
 
     chmod 755 velma_setup.sh 
