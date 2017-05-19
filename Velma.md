@@ -6,7 +6,7 @@ The workspace was tested for the following environment:
 
 You should uninstall some packages using command:
 
-    sudo apt remove ros-kinetic-desktop-full libdart libsdformat libignition-math2 gazebo7\
+    sudo apt remove ros-kinetic-desktop-full libignition-math2 gazebo7\
       gazebo7-common gazebo7-plugin-base ros-kinetic-gazebo-msgs ros-kinetic-gazebo-ros-control\
       ros-kinetic-gazebo-ros 
 
