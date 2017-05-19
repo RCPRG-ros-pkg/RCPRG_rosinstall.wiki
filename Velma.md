@@ -44,9 +44,13 @@ The details on workspace dependencies are provided during the set-up procedure.
 
 # Set-up
 Source ROS Kinetic: `source /opt/ros/kinetic/setup.bash`.
-Download the [set-up script](https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/velma_setup.sh). Change its permissions and execute:
+Download the [set-up script](https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/velma_setup.sh). Change its permissions:
 
-    chmod 755 velma_setup.sh && velma_setup.sh <version> directory
+    chmod 755 velma_setup.sh 
+
+ and execute:
+
+    ./velma_setup.sh <version> directory
 
 To see the full list of available versions execute the script without arguments.
 The argument `directory` is the destination installation directory.
