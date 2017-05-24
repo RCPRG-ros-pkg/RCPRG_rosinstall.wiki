@@ -13,7 +13,7 @@ You should uninstall some packages using command:
 
 And to install dependencies, use command:
 
-    sudo apt install ros-kinetic-pcl-ros\
+    sudo apt install python-wstool ros-kinetic-pcl-ros\
      libprotobuf-dev libprotoc-dev protobuf-compiler libtinyxml2-dev\
      libtar-dev libtbb-dev libfreeimage-dev libignition-transport0-dev omniorb omniidl\
      libomniorb4-dev libxerces-c-dev doxygen python-catkin-tools libqtwebkit-dev libgts-dev\
