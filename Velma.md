@@ -22,7 +22,8 @@ And to install dependencies, use command:
      ros-kinetic-controller-manager ros-kinetic-urdfdom-py ros-kinetic-transmission-interface\
      ros-kinetic-eigen-conversions ros-kinetic-octomap ros-kinetic-octomap-ros\
      ros-kinetic-joint-limits-interface ros-kinetic-ompl ros-kinetic-controller-interface\
-     ros-kinetic-moveit-planners-ompl ros-kinetic-moveit-planners
+     ros-kinetic-moveit-planners-ompl ros-kinetic-moveit-planners\
+     ros-kinetic-moveit-ros-planning-interface
 
 All dependencies should be satisfied on machines in labs 012 and P109. In case of any errors please contact the maintainer.
 
