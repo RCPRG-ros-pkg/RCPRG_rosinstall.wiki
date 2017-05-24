@@ -13,7 +13,7 @@ You should uninstall some packages using command:
 
 And to install dependencies, use command:
 
-    sudo apt install libfcl-dev ros-kinetic-pcl-ros\
+    sudo apt install ros-kinetic-pcl-ros\
      libprotobuf-dev libprotoc-dev protobuf-compiler libtinyxml2-dev\
      libtar-dev libtbb-dev libfreeimage-dev libignition-transport0-dev omniorb omniidl\
      libomniorb4-dev libxerces-c-dev doxygen python-catkin-tools libqtwebkit-dev libgts-dev\
@@ -22,7 +22,7 @@ And to install dependencies, use command:
      ros-kinetic-controller-manager ros-kinetic-urdfdom-py ros-kinetic-transmission-interface\
      ros-kinetic-eigen-conversions ros-kinetic-octomap ros-kinetic-octomap-ros\
      ros-kinetic-joint-limits-interface ros-kinetic-ompl ros-kinetic-controller-interface\
-     ros-kinetic-moveit-planners
+     ros-kinetic-moveit-planners-ompl ros-kinetic-moveit-planners
 
 All dependencies should be satisfied on machines in labs 012 and P109. In case of any errors please contact the maintainer.
 
