@@ -64,7 +64,7 @@ The argument `directory` is the destination installation directory.
 Wait till workspace is downloaded and compiled. It may take a while (few hours).
 
 # Running the simulator
-The workspace's setup.bash must be sourced in each terminal:
+The setup.bash script of the 'top' workspace must be sourced in each terminal:
 
     source [path_to_workspace]/top/devel/setup.bash
 
