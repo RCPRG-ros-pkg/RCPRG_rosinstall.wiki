@@ -55,9 +55,10 @@ Download the [set-up script](https://raw.githubusercontent.com/RCPRG-ros-pkg/RCP
 
  and execute:
 
-    ./velma_setup.sh latest directory
+    ./velma_setup.sh <version> directory
 
 To see the full list of available versions execute the script without arguments.
+In this case, <version> should be set to 'latest'.
 The argument `directory` is the destination installation directory.
 
 Wait till workspace is downloaded and compiled. It may take a while (few hours).
