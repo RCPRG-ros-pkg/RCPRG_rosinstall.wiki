@@ -8,7 +8,7 @@ You should uninstall some packages using command:
 
     sudo apt remove ros-kinetic-desktop-full libignition-math2 gazebo7\
       gazebo7-common gazebo7-plugin-base ros-kinetic-gazebo-msgs ros-kinetic-gazebo-ros-control\
-      ros-kinetic-gazebo-ros libbullet-dev
+      ros-kinetic-gazebo-ros
 
 
 And to install dependencies, use command:
@@ -108,16 +108,20 @@ You can also run:
 * example scripts:
   * for grippers:
 
-    `rosrun velma_task_cs_ros_interface grippers.py`
+    `rosrun velma_task_cs_ros_interface test_grippers.py`
 
     this is also a testing script.
 
   * for Cartesian impedance:
 
-    `rosrun velma_task_cs_ros_interface cimp_test.py`
+    `rosrun velma_task_cs_ros_interface test_cimp.py`
 
     this script requires running planner.
 
   * for joint impedance:
 
-    `rosrun velma_task_cs_ros_interface jimp_test.py`
+    `rosrun velma_task_cs_ros_interface test_jimp.py`
+
+  * for head:
+
+    `rosrun velma_task_cs_ros_interface test_head.py`
