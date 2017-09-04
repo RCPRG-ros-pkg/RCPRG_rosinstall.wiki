@@ -10,6 +10,8 @@
 
     1. [Tests](https://github.com/RCPRG-ros-pkg/RCPRG_rosinstall/wiki/Running-tests-for-Velma)
 
+    1. [Tasks](https://github.com/RCPRG-ros-pkg/RCPRG_rosinstall/wiki/Tasks-for-Velma)
+
 1. [Velma - older versions](https://github.com/RCPRG-ros-pkg/RCPRG_rosinstall/wiki/Velma-(v0.1.0))
 
 1. [BarrettHand - simulation](https://github.com/RCPRG-ros-pkg/RCPRG_rosinstall/wiki/BarrettHand-simulation)
