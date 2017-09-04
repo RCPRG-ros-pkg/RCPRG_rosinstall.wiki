@@ -1,6 +1,6 @@
 # Installation
 Please follow the steps described in section [Set up: Velma (latest version)](https://github.com/RCPRG-ros-pkg/RCPRG_rosinstall/wiki/Set-up:-Velma-(latest-version)).
-The simulator is provided in both versions: `latest` and `latest_hw`.
+The simulator is provided in both versions: `latest` and `latest_hw`, but if You don't want to run real hardware, install the simulation-only version.
 
 # Running the simulator
 The setup.bash script of the 'top' workspace must be sourced in each terminal:
