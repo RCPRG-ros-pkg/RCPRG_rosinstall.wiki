@@ -1,4 +1,4 @@
-This page describes how to set up workspace for WUT Velma robot (latest version).
+This page describes how to set up workspace for WUT Velma robot (simulation, latest version).
 
 # Requirements
 The workspace was tested for the following environment:
