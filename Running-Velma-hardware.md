@@ -23,72 +23,59 @@ To run Velma hardware, the version `latest_hw` must be installed.
 
     1. Run the script by pushing several times the **Start Key** button (the green button with **+** sign). All three indicators at the bottom of the screen should be green.
 
-1. The following commands should be executed in multiple terminals. In each terminal, workspace configuration file should be sourced: `source path_to_workspace/top/devel/setup.bash` and ROS master URI should be set to lwr-controller: `export ROS_MASTER_URI=http://lwr-controller:11311`
+1. The following commands should be executed in multiple terminals. In each terminal, workspace configuration file should be sourced:
+
+    `source path_to_workspace/top/devel/setup.bash`
+
+    and ROS master URI should be set to lwr-controller: 
+
+    `export ROS_MASTER_URI=http://lwr-controller:11311`
 
 1. Execute the following commands on **lwr-controller** using multiple SSH connections:
 
-    1. `roscore`
+    1. Initialize ROS:
 
-    1. `roslaunch velma_ec_driver velma_ec_re.launch`
+        `roscore`
 
-The setup.bash script of the 'top' workspace must be sourced in each terminal:
+    1. Run real effector of torso, neck and grippers (devices connected to Ethercat):
 
-    source [path_to_workspace]/top/devel/setup.bash
+        `roslaunch velma_ec_driver velma_ec_re.launch`
 
-Run:
-1. `roscore`
-1. RE of simulated Velma robot:
+    1. Run real effector of right manipulator:
 
-    `roslaunch velma_sim_gazebo velma_gazebo_re.launch`
+        `roslaunch velma_core_re_lwr velma_re_lwr_r.launch`
 
-1. VE of simulated Velma robot:
+    1. Run real effector of left manipulator:
 
-    `roslaunch velma_core_ve_body velma_gazebo_ve_body.launch`
+        `roslaunch velma_core_re_lwr velma_re_lwr_l.launch`
 
-1. CS of core agent:
+    1. Run virtual effector of whole body:
 
-    `roslaunch velma_core_cs velma_core_cs.launch`
+        `roslaunch velma_core_ve_body velma_gazebo_ve_body.launch cset:=true`
 
-1. CS of task agent:
+        the **cset** roslaunch argument indicates that the subsystem should run on single, predefined cpu.
 
-    `roslaunch velma_task_cs_ros_interface velma_task_cs_ros_interface.launch`
+    1. Run control subsystem of the core agent:
 
-All four subsystems must run on one machine.
+        `roslaunch velma_core_cs velma_core_cs.launch cset:=true`
 
-You can also run:
-* rqt utility to see the state of the subsystems:
+        the **cset** roslaunch argument indicates that the subsystem should run on single, predefined cpu.
 
-    `rosrun rqt_agent rqt_agent`
+    1. Run ROS interface of the control subsystem of the task agent:
 
-* rviz to see the state of the robot:
+        `roslaunch velma_task_cs_ros_interface velma_task_cs_ros_interface.launch`
 
-    `rosrun rviz rviz`
+1. You can also run some visualization tools on remote machine (other than **lwr-controller**):
+    * rqt utility to see the state of the subsystems:
 
-* gazebo client to see the state of simulator:
+        `rosrun rqt_agent rqt_agent`
 
-    `gzclient`
+    * rviz to see the state of the robot:
 
-* planner for Velma robot (needed by some test scripts):
+        `rosrun rviz rviz`
+
+1. In order to realize some simple tasks, planner must be running on remote machine:
 
     `roslaunch planner planner.launch`
 
-* example scripts:
-  * for grippers:
-
-    `rosrun velma_task_cs_ros_interface test_grippers.py`
-
-    this is also a testing script.
-
-  * for Cartesian impedance:
-
-    `rosrun velma_task_cs_ros_interface test_cimp.py`
-
-    this script requires running planner.
-
-  * for joint impedance:
-
-    `rosrun velma_task_cs_ros_interface test_jimp.py`
-
-  * for head:
-
-    `rosrun velma_task_cs_ros_interface test_head.py`
+It is recommended to run high-level control programs on **lwr-controller** to aviod time synchronization issues between lwr-controller and other PCs.
