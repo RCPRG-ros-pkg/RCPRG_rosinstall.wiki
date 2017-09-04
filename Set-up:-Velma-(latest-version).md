@@ -44,7 +44,14 @@ and uninstall ros-kinetic-desktop:
 
 The details on workspace dependencies are provided during the set-up procedure.
 
+Also, for hardware support, libuio must be installed on the machine of compilation.
+Our branch of libuio is [here](https://github.com/RCPRG-ros-pkg/libuio).
+For simulation only, libuio is not needed.
+
 # Set-up
+
+## Common part
+
 Source ROS Kinetic: 
 
     source /opt/ros/kinetic/setup.bash
@@ -53,15 +60,19 @@ Download the [set-up script](https://raw.githubusercontent.com/RCPRG-ros-pkg/RCP
 
     chmod 755 velma_setup.sh 
 
- and execute:
+and execute (it may take few hours):
 
     ./velma_setup.sh <version> directory
 
 To see the full list of available versions execute the script without arguments.
-In this case, <version> should be set to 'latest'.
 The argument `directory` is the destination installation directory.
 
-Wait till workspace is downloaded and compiled. It may take a while (few hours).
+## Simulation only
+In this case, <version> should be set to 'latest'.
+
+## Simulation and hardware support
+In this case, <version> should be set to 'latest_hw'.
+Please note, that [libuio](https://github.com/RCPRG-ros-pkg/libuio) must be installed for hardware support.
 
 # Running the simulator
 The setup.bash script of the 'top' workspace must be sourced in each terminal:
