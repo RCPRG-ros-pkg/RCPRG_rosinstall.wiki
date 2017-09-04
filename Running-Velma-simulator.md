@@ -43,24 +43,3 @@ You can also run:
 * planner for Velma robot (needed by some test scripts):
 
     `roslaunch planner planner.launch`
-
-* example scripts:
-  * for grippers:
-
-    `rosrun velma_task_cs_ros_interface test_grippers.py`
-
-    this is also a testing script.
-
-  * for Cartesian impedance:
-
-    `rosrun velma_task_cs_ros_interface test_cimp.py`
-
-    this script requires running planner.
-
-  * for joint impedance:
-
-    `rosrun velma_task_cs_ros_interface test_jimp.py`
-
-  * for head:
-
-    `rosrun velma_task_cs_ros_interface test_head.py`
