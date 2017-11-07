@@ -1,1 +1,0 @@
-Some tasks for Velma are available in a private repository [here](https://github.com/RCPRG-ros-pkg/velma_tasks/wiki).
