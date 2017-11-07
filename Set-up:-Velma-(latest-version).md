@@ -1,3 +1,5 @@
+**WARNING: this page is outdated, please use the newest [instructions](https://github.com/RCPRG-ros-pkg/RCPRG_rosinstall/wiki/Velma)**
+
 This page describes how to set up workspace for WUT Velma robot (simulation, latest version).
 
 # Requirements
