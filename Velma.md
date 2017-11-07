@@ -7,7 +7,7 @@ The workspace was tested for the following environment:
 The details on workspace dependencies are provided during the set-up procedure.
 All dependencies should be satisfied on machines in labs 012 and P109. In case of any errors please contact the maintainer.
 
-# Set-up
+# Building from sources
 
 Source ROS Kinetic: 
 
