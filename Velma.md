@@ -21,7 +21,7 @@ and execute (it may take few hours):
 
     ./setup_stero.sh build_directory build_type
 
-If your do not have enough RAM (8GB), you should set number of threads to lower value (e.g. 2).
+If your do not have enough RAM (8GB), you should set number of threads to lower value (e.g. 2), using -j option.
 The argument `build_directory` is the destination directory and `build_type` can be one of the following: *Debug*, *DebWithRelInfo*, *Release*. Build type should be set to *DebWithRelInfo*, unless there is not enough space on your partition (about 20GB). For much smaller size of build objects, use *Release* build type.
 
 # Documentation for WUT Velma System
