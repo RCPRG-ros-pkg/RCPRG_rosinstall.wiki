@@ -1,31 +1,43 @@
-**WARNING:** This page is outdated!
+# Setup of Velma robot controller
 
 This page describes how to set up workspace for WUT Velma robot simulation.
-
-# Requirements
-The workspace was tested for the following environment:
-* Ubuntu 16.04 with ros-kinetic
-
+The build procedure was tested in *Ubuntu 18.04* with *ROS melodic*.
 The details on workspace dependencies are provided during the set-up procedure.
 All dependencies should be satisfied on machines in labs 012 and P109. In case of any errors please contact the maintainer.
+Also, the workspaces are installed on all machines in P109 in */opt* directory.
 
-# Building from sources
+## Building from sources
 
-Source ROS Kinetic: 
+Clone branch melodic-devel of this repo:
 
-    source /opt/ros/kinetic/setup.bash
+    git clone -b melodic-devel https://github.com/RCPRG-ros-pkg/RCPRG_rosinstall.git
 
-Download the [set-up script](https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/setup_stero.sh). Change its permissions:
+Change current working directory to the downloaded folder:
 
-    chmod 755 setup_stero.sh 
+    cd RCPRG_rosinstall
 
-and execute (it may take few hours):
+Source ROS melodic: 
 
-    ./setup_stero.sh build_directory build_type
+    source /opt/ros/melodic/setup.bash
 
-If your do not have enough RAM (8GB), you should set number of threads to lower value (e.g. 2), using `-j` option.
-The argument `build_directory` is the destination directory and `build_type` can be one of the following: *Debug*, *DebWithRelInfo*, *Release*. Build type should be set to *DebWithRelInfo*, unless there is not enough space on your partition (about 20GB). For much smaller size of build objects, use *Release* build type.
+Run *setup.sh* script. It has the following arguments:
 
-# Documentation for WUT Velma System
+    ./setup.sh build_directory build_type [options]
+
+where:
+ * **build_directory** is a directory where all workspaces will be downloaded and build.
+ * **build_type** can be one of (*Debug* | *RelWithDebInfo* | *Release*). Default and recommended option is *RelWithDebInfo*, i.e. release build with some debug symbols. Build type should be set to *DebWithRelInfo*, unless there is not enough space on your partition (about 20GB). For much smaller size of build objects, use *Release* build type.
+ * Options:
+   * **-i [ --install ] arg**   Install to directory *arg*
+   * **-j arg**                 Use *arg* CPU cores. By default, all cores are used. You should limit number of cores according to available RAM. Compilation uses about 2GB of RAM per core, e.g. if you have 8GB RAM, you should use opition -j 3.
+
+Example setup command:
+
+    ./setup.sh ~/ws RelWithDebInfo -j 3
+
+This command will create *ws* directory in your home directory and download and build all catkin workspaces needed for running simulated Velma system.
+The whole setup procedure may take several hours.
+
+## Documentation for WUT Velma System
 
 Documentation for WUT Velma system is available [here](https://rcprg-ros-pkg.github.io/velma_docs).
