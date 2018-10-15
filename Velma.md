@@ -1,3 +1,5 @@
+**WARNING:** This page is outdated!
+
 This page describes how to set up workspace for WUT Velma robot simulation.
 
 # Requirements
