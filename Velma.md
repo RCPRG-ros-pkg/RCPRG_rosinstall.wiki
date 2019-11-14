@@ -34,6 +34,10 @@ Type
 
 for documentation of all arguments.
 
+If the build procedure consumes all your RAM, then you should limit the number of CPUs using e.g. parameter: -- -j 2
+
+    ./setup.sh -d ~/velma -b Release -g -o -f -v -- -j 2
+
 ### Option 2: If you have already insalled ws_gazebo workspace then:
 Source ws_gazebo workspace: 
 
