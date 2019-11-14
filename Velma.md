@@ -16,6 +16,7 @@ Change current working directory to the downloaded folder:
 
     cd RCPRG_rosinstall
 
+### Option 1: If you need full installation of all workspaces (ws_gazebo, ws_orocos, ws_fabric and ws_velma_os), then:
 Source ROS melodic: 
 
     source /opt/ros/melodic/setup.bash
@@ -32,6 +33,19 @@ Type
     ./setup.sh --help
 
 for documentation of all arguments.
+
+### Option 2: If you have already insalled ws_gazebo workspace then:
+Source ws_gazebo workspace: 
+
+    source /opt/ws_gazebo/setup.bash
+
+Now you can run the setup script. The script has several arguments.
+For Gazebo simulation run the following command:
+
+    ./setup.sh -d ~\velma -b Release -o -f -v
+
+The command will install 3 workspaces: for *Orocos*, *FABRIC* and *Velma* in directory *velma* in your home folder.
+The whole setup procedure may take several hours.
 
 ## Documentation for WUT Velma System
 
