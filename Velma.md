@@ -54,6 +54,11 @@ If the build procedure consumes all your RAM, then you should limit the number o
 
     ./setup.sh -d ~/velma -b Release -g -o -f -v -- -j 2
 
+or
+
+    ./setup.sh -d ~/velma -b Release -o -f -v -- -j 2
+
+if you are installing over /opt/ws_gazebo
 ## Documentation for WUT Velma System
 
 Documentation for WUT Velma system is available [here](https://rcprg-ros-pkg.github.io/velma_docs).
