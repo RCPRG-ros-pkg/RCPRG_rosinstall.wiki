@@ -28,15 +28,6 @@ For Gazebo simulation run the following command:
 
 The command will install 4 workspaces: for *Gazebo*, *Orocos*, *FABRIC* and *Velma* in directory *velma* in your home folder.
 The whole setup procedure may take several hours.
-Type
-
-    ./setup.sh --help
-
-for documentation of all arguments.
-
-If the build procedure consumes all your RAM, then you should limit the number of CPUs using e.g. parameter: -- -j 2
-
-    ./setup.sh -d ~/velma -b Release -g -o -f -v -- -j 2
 
 ### Option 2: If you have already insalled ws_gazebo workspace then:
 Source ws_gazebo workspace: 
@@ -50,6 +41,18 @@ For Gazebo simulation run the following command:
 
 The command will install 3 workspaces: for *Orocos*, *FABRIC* and *Velma* in directory *velma* in your home folder.
 The whole setup procedure may take several hours.
+
+### Issues
+
+Type
+
+    ./setup.sh --help
+
+for documentation of all arguments.
+
+If the build procedure consumes all your RAM, then you should limit the number of CPUs using e.g. parameter: -- -j 2
+
+    ./setup.sh -d ~/velma -b Release -g -o -f -v -- -j 2
 
 ## Documentation for WUT Velma System
 
