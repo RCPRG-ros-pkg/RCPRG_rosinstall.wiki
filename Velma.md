@@ -24,7 +24,7 @@ Source ROS melodic:
 Now you can run the setup script. The script has several arguments.
 For Gazebo simulation run the following command:
 
-    ./setup.sh -d ~\velma -b Release -g -o -f -v
+    ./setup.sh -d ~/velma -b Release -g -o -f -v
 
 The command will install 4 workspaces: for *Gazebo*, *Orocos*, *FABRIC* and *Velma* in directory *velma* in your home folder.
 The whole setup procedure may take several hours.
@@ -42,7 +42,7 @@ Source ws_gazebo workspace:
 Now you can run the setup script. The script has several arguments.
 For Gazebo simulation run the following command:
 
-    ./setup.sh -d ~\velma -b Release -o -f -v
+    ./setup.sh -d ~/velma -b Release -o -f -v
 
 The command will install 3 workspaces: for *Orocos*, *FABRIC* and *Velma* in directory *velma* in your home folder.
 The whole setup procedure may take several hours.
