@@ -22,9 +22,9 @@ Source ROS melodic:
     source /opt/ros/melodic/setup.bash
 
 Now you can run the setup script. The script has several arguments.
-For Gazebo simulation run the following command:
+To build all required workspaces run the following command:
 
-    ./setup.sh -d ~/velma -b Release -g -o -f -v
+    ./setup.sh -x /opt/ros/melodic -d ~/velma -b Release -g -o -f -v
 
 The command will install 4 workspaces: for *Gazebo*, *Orocos*, *FABRIC* and *Velma* in directory *velma* in your home folder.
 The whole setup procedure may take several hours.
@@ -35,9 +35,9 @@ Source ws_gazebo workspace:
     source /opt/ws_gazebo/setup.bash
 
 Now you can run the setup script. The script has several arguments.
-For Gazebo simulation run the following command:
+To build all required workspaces run the following command:
 
-    ./setup.sh -d ~/velma -b Release -o -f -v
+    ./setup.sh -x /opt/ws_gazebo -d ~/velma -b Release -o -f -v
 
 The command will install 3 workspaces: for *Orocos*, *FABRIC* and *Velma* in directory *velma* in your home folder.
 The whole setup procedure may take several hours.
@@ -52,11 +52,11 @@ for documentation of all arguments.
 
 If the build procedure consumes all your RAM, then you should limit the number of CPUs using e.g. parameter: -- -j 2
 
-    ./setup.sh -d ~/velma -b Release -g -o -f -v -- -j 2
+    ./setup.sh -x /opt/ros/melodic -d ~/velma -b Release -g -o -f -v -- -j 2
 
 or
 
-    ./setup.sh -d ~/velma -b Release -o -f -v -- -j 2
+    ./setup.sh -x /opt/ws_gazebo -d ~/velma -b Release -o -f -v -- -j 2
 
 if you are installing over /opt/ws_gazebo
 ## Documentation for WUT Velma System
