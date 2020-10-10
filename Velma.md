@@ -29,18 +29,16 @@ To build all required workspaces run the following command:
 The command will install 4 workspaces: for *Gazebo*, *Orocos*, *FABRIC* and *Velma* in directory *velma* in your home folder.
 The whole setup procedure may take several hours.
 
-### Option 2: If you have already insalled ws_gazebo workspace then:
-Source ws_gazebo workspace: 
+You can now source to the built workspace with command:
 
-    source /opt/ws_gazebo/setup.bash
+    source ~/velma/ws_velma_os/devel/setup.bash
 
-Now you can run the setup script. The script has several arguments.
-To build all required workspaces run the following command:
+### Option 2: If you have already installed ws_gazebo workspace
 
-    ./setup.sh -x /opt/ws_gazebo -d ~/velma -b Release -o -f -v
+On the Ubuntu Live image, the workspaces are installed in /opt
+You can source to the workspace with command
 
-The command will install 3 workspaces: for *Orocos*, *FABRIC* and *Velma* in directory *velma* in your home folder.
-The whole setup procedure may take several hours.
+    source /opt/ws_velma_os/setup.bash
 
 ### Issues
 
@@ -54,11 +52,6 @@ If the build procedure consumes all your RAM, then you should limit the number o
 
     ./setup.sh -x /opt/ros/melodic -d ~/velma -b Release -g -o -f -v -- -j 2
 
-or
-
-    ./setup.sh -x /opt/ws_gazebo -d ~/velma -b Release -o -f -v -- -j 2
-
-if you are installing over /opt/ws_gazebo
 ## Documentation for WUT Velma System
 
 Documentation for WUT Velma system is available [here](https://rcprg-ros-pkg.github.io/velma_docs).
